@@ -14,13 +14,13 @@ export default function Contact() {
       href: "https://www.instagram.com/_melatipuspa/",
       external: true,
     },
-    {
-      id: "03",
-      label: "Phone",
-      value: "+62 858-4796-6662",
-      href: "https://wa.me/6285847966662",
-      external: true,
-    },
+    // {
+    //   id: "03",
+    //   label: "Phone",
+    //   value: "+62 858-4796-6662",
+    //   href: "https://wa.me/6285847966662",
+    //   external: true,
+    // },
     {
       id: "04",
       label: "Based in",
