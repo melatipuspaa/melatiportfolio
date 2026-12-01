@@ -22,6 +22,7 @@ export const projects: Project[] = [
       { type: "image", src: "/image/CH bday design.png" },
       { type: "image", src: "/image/July 9, 2026 at 000 AM (1).png" },
       { type: "image", src: "/image/July 9, 2026 at 000 AM.png" },
+      { type: "image", src: "/image/Mel's Design (1).png" },
       { 
   type: "video", 
   src: "/video/1028(3).mp4", 

@@ -131,83 +131,85 @@ export default function About() {
         </section>
 
         {/* Experience */}
-        <section className="border-t border-[#E4CDAF]/15 py-20 md:py-28">
-          <div className="grid gap-12 md:grid-cols-[0.35fr_1fr]">
+<section className="border-t border-[#E4CDAF]/15 py-20 md:py-28">
+  <div className="grid gap-12 md:grid-cols-[0.35fr_1fr]">
 
-            <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#E4CDAF]/50">
-                Experience
-              </p>
+    <div>
+      <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#E4CDAF]/50">
+        Industry Experience
+      </p>
 
-              <p className="mt-4 font-serif text-3xl italic text-[#C2B280]">
-                Where 'oops' becomes 'oh, that works.
-                <br />
-              </p>
-            </div>
+      <p className="mt-4 font-serif text-3xl italic text-[#C2B280]">
+        Where 'oops' becomes 'oh, that works.
+        <br />
+      </p>
+    </div>
 
-            <div>
-              <div className="border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
+    <div>
+      <div className="border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
 
-                <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
-                  <h2 className="text-2xl font-medium text-[#F3E8D6]">
-                    Bingkai Karya
-                  </h2>
+        <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <h2 className="text-2xl font-medium text-[#F3E8D6]">
+            Bingkai Karya
+          </h2>
 
-                  <span className="text-[9px] uppercase tracking-[0.25em] text-[#E4CDAF]/45">
-                    Creative Team / 6 Months (Nov 2025 — Apr 2026)
-                  </span>
-                </div>
+          <span className="text-[9px] uppercase tracking-[0.25em] text-[#E4CDAF]/45">
+            Creative Team / 6 Months (Nov 2025 — Apr 2026)
+          </span>
+        </div>
 
-                <p className="mt-6 max-w-2xl text-sm leading-7 text-[#E4CDAF]/70 md:text-base">
-                  During my internship at Bingkai Karya, I got to experience
-                  what it's like to turn creative ideas into actual
-                  content. I worked on YouTube thumbnails, Instagram feeds
-                  and Stories, video editing, and YouTube News productions.
-                </p>
+        <p className="mt-6 max-w-2xl text-sm leading-7 text-[#E4CDAF]/70 md:text-base">
+          During my internship at Bingkai Karya, I got to experience
+          what it's like to turn creative ideas into actual
+          content. I worked on YouTube thumbnails, Instagram feeds
+          and Stories, video editing, and YouTube News productions.
+        </p>
 
-                <p className="mt-4 max-w-2xl text-sm leading-7 text-[#E4CDAF]/60 md:text-base">
-                  I also got the chance to step in front of the camera for
-                  several productions. It taught me that creative work isn't
-                  always about making things look good — sometimes it's about
-                  knowing how to communicate an idea, adapt quickly, and not
-                  panic when the plan suddenly changes.
-                </p>
+        <p className="mt-4 max-w-2xl text-sm leading-7 text-[#E4CDAF]/60 md:text-base">
+          I also got the chance to step in front of the camera for
+          several productions. It taught me that creative work isn't
+          always about making things look good — sometimes it's about
+          knowing how to communicate an idea, adapt quickly, and not
+          panic when the plan suddenly changes.
+        </p>
 
-                <p className="mt-4 max-w-2xl text-sm leading-7 text-[#E4CDAF]/50 md:text-base">
-                Bingkai Karya is a media bringing the concept of Podcast Network and News Portal providing various programs. 
-                </p>
+        <p className="mt-4 max-w-2xl text-sm leading-7 text-[#E4CDAF]/50 md:text-base">
+        Bingkai Karya is a media bringing the concept of Podcast Network and News Portal providing various programs. 
+        </p>
 
-                <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[9px] uppercase tracking-[0.25em] text-[#C2B280]">
-                  <span>Design</span>
-                  <span>Video Editing</span>
-                  <span>Content Creation</span>
-                  <span>On-Camera Talent</span>
-                </div>
-              </div>
+        <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[9px] uppercase tracking-[0.25em] text-[#C2B280]">
+          <span>Design</span>
+          <span>Video Editing</span>
+          <span>Content Creation</span>
+          <span>On-Camera Talent</span>
+        </div>
+      </div>
 
-              {/* <div className="mt-12 border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
-                <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
-                  <h2 className="text-2xl font-medium text-[#F3E8D6]">
-                    Look At Love International
-                  </h2>
+      {/* SEMENTARA DIMATIKAN — Look At Love International
+      <div className="mt-12 border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
+        <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <h2 className="text-2xl font-medium text-[#F3E8D6]">
+            Look At Love International
+          </h2>
 
-                  <span className="text-[9px] uppercase tracking-[0.25em] text-[#E4CDAF]/45">
-                    Graphic Designer
-                  </span>
-                </div>
+          <span className="text-[9px] uppercase tracking-[0.25em] text-[#E4CDAF]/45">
+            Graphic Designer
+          </span>
+        </div>
 
-                <p className="mt-6 max-w-2xl text-sm leading-7 text-[#E4CDAF]/70 md:text-base">
-                  More recently, I became part of Look At Love International
-                  as a graphic designer. Look at Love is a youth-led volunteer community dedicated to creating meaningful impact through service, compassion, and integrity.
-                  It's another space where I can
-                  explore visual storytelling while working with people who
-                  care about creativity, collaboration, and making something
-                  meaningful.
-                </p>
-              </div>
-            </div> */}
-          </div>
-        </section>
+        <p className="mt-6 max-w-2xl text-sm leading-7 text-[#E4CDAF]/70 md:text-base">
+          More recently, I became part of Look At Love International
+          as a graphic designer. Look at Love is a youth-led volunteer community dedicated to creating meaningful impact through service, compassion, and integrity.
+          It's another space where I can
+          explore visual storytelling while working with people who
+          care about creativity, collaboration, and making something
+          meaningful.
+        </p>
+      </div>
+      */}
+    </div>
+  </div>
+</section>
 
         {/* Creative Identity */}
         <section className="border-t border-[#E4CDAF]/15 py-20 md:py-28">
