@@ -185,7 +185,7 @@ export default function About() {
                 </div>
               </div>
 
-              <div className="mt-12 border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
+              {/* <div className="mt-12 border-l border-[#E4CDAF]/20 pl-6 md:pl-10">
                 <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
                   <h2 className="text-2xl font-medium text-[#F3E8D6]">
                     Look At Love International
@@ -205,7 +205,7 @@ export default function About() {
                   meaningful.
                 </p>
               </div>
-            </div>
+            </div> */}
           </div>
         </section>
 
