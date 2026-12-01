@@ -112,7 +112,7 @@ export default function About() {
 
             <div className="relative aspect-[4/5] overflow-hidden bg-[#5B3A29]">
               <img
-                src="/image/Copy of Potapoto (21 of 85) - Copy.JPG"
+                src="/image/Gemini_Generated_Image_it36n7it36n7it36.png"
                 alt="Melati Puspa Anindita"
                 className="h-full w-full object-cover"
               />
