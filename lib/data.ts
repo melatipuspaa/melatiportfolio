@@ -93,11 +93,11 @@ export const projects: Project[] = [
         src: "/video/CapCut _ Video Editor _ All-In-One Video Editing Software _ CapCut - Google Chrome 2026-07-05 00-29-05 (online-video-cutter.com) (3).mp4",
         poster: "/image/Screenshot 2026-09-24 231504.png",
       },
-      {
+      /*{
         type: "video",
         src: "/video/recap p5(1).mp4",
         poster: "/image/Screenshot 2026-09-24 231530.png",
-      },
+      },*/
       {
         type: "video",
         src: "/video/SaveClip.App_AQPtph8tmdWNvTTrkxE2lR17GotB3oN8GNYtKpyw4l3pxwxAYE_gl8X_F_wP0LzYy8OzFEGXMFEVjib8tpjMqrjvtJb0cxxlm9p4Jks.mp4",
