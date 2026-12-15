@@ -1,201 +1,271 @@
+
 import Link from "next/link";
 
 export default function Hero() {
-  const highlights = [
+  const projects = [
     {
-      id: "01",
-      label: "Design",
-      desc: "Visual & graphic pieces",
-      emoji: "𖦹",
+      number: "01",
+      category: "Graphic Design",
+      title: "Visual Experiments",
+      description:
+        "Social media designs, posters & random visual explorations.",
+      image: "/image/eb854cbea2e988bb751ccd71a9d3fd06-Photoroom.png",
     },
     {
-      id: "02",
-      label: "Edit",
-      desc: "Video, Image & short reels",
-      emoji: "𖦹",
+      number: "02",
+      category: "Video Editing",
+      title: "Moving Stories",
+      description:
+        "Fan edits, vlogs, short-form videos & creative cuts.",
+      image: "/image/aa4b30448e99fc2767d90964ef5d12e8-Photoroom.png",
     },
     {
-      id: "03",
-      label: "Create",
-      desc: "Ideas into reality",
-      emoji: "𖦹",
+      number: "03",
+      category: "Digital Media",
+      title: "Little Details",
+      description:
+        "Thumbnails, image manipulation & digital creations.",
+      image: "/image/a9f44d1ca378b9f1a1fab687ba645fcf-Photoroom.png",
     },
   ];
 
   return (
-    <section className="relative mx-auto flex min-h-[calc(100vh-6rem)] max-w-7xl flex-col justify-center overflow-hidden px-6 py-20 md:px-10 lg:px-16">
-      {/* Top Label */}
-      <div className="mb-14 flex items-center justify-center gap-4 animate-fade-in">
-        <span className="h-px w-10 bg-[#C2B280]/50" />
+    <main className="relative overflow-hidden text-[#F3E8D6]">
 
-        <span className="text-[10px] font-semibold uppercase tracking-[0.4em] text-[#C2B280]/80">
-          Mel&apos;s Portfolio
-        </span>
+      {/* HERO */}
+      <section className="relative flex min-h-[90vh] flex-col justify-center px-6 py-24 md:px-12 lg:px-20">
 
-        <span className="h-px w-10 bg-[#C2B280]/50" />
-      </div>
+        <div className="relative flex justify-center">
 
-      {/* Main Content */}
-      <div className="relative flex items-center justify-center">
-        {/* ── Left floating image ───────────── */}
-        <img
-          src="/image/055978d77058ad7bf886adcc5ab2a561-Photoroom.png"
-          alt=""
-          className="
-            pointer-events-none
-            absolute
-            left-[2%]
-            top-1/2
-            z-10
-            hidden
-            w-20
-            -translate-y-1/2
-            rotate-[-12deg]
-            opacity-80
-            animate-[float_6s_ease-in-out_infinite]
-            md:block
-            md:w-24
-            lg:left-[5%]
-            lg:w-28
-            xl:left-[8%]
-          "
-        />
+          <img
+            src="/image/055978d77058ad7bf886adcc5ab2a561-Photoroom.png"
+            alt=""
+            className="pointer-events-none absolute left-[3%] top-1/2 hidden w-36 -translate-y-1/2 rotate-[-12deg] animate-[float_6s_ease-in-out_infinite] opacity-90 xl:block"
+          />
 
-        {/* ── Right floating image ──────────── */}
-        <img
-          src="/image/255f0d5cdb56a237f7839f201a2342ae-Photoroom.png"
-          alt=""
-          className="
-            pointer-events-none
-            absolute
-            right-[2%]
-            top-1/2
-            z-10
-            hidden
-            w-16
-            -translate-y-1/2
-            rotate-[15deg]
-            opacity-70
-            animate-[float_8s_ease-in-out_infinite]
-            md:block
-            md:w-20
-            lg:right-[5%]
-            lg:w-24
-            xl:right-[8%]
-          "
-        />
+          <img
+            src="/image/255f0d5cdb56a237f7839f201a2342ae-Photoroom.png"
+            alt=""
+             className="pointer-events-none absolute right-[3%] top-1/2 hidden w-36 -translate-y-1/2 rotate-[15deg] animate-[float_8s_ease-in-out_infinite] opacity-90 xl:block"
+          />
 
-        {/* ── Main title ───────────────────── */}
-        <div className="relative z-20 text-center">
-          <h1 className="mx-auto max-w-5xl text-6xl font-medium leading-[0.85] tracking-[-0.06em] text-[#F3E8D6] sm:text-7xl md:text-8xl lg:text-[9rem] animate-fade-in">
-            Little things,
-            <br />
+          <div className="relative z-10 text-center">
 
-            <span className="font-serif italic text-[#C2B280]">
-              made slowly.
-            </span>
-          </h1>
+            <h1 className="text-6xl font-medium leading-[0.9] tracking-[-0.06em] sm:text-7xl md:text-8xl lg:text-[9rem]">
+              Little things,
+              <br />
+              <span className="font-serif italic text-[#C2B280]">
+                made slowly.
+              </span>
+            </h1>
 
-          {/* ⭐ FLOATING IMAGE — Bawah headline, muncul di mobile juga */}
-          <div className="relative mx-auto mt-6 flex items-center justify-center sm:mt-8">
             <img
               src="/image/copi.png"
               alt=""
-              className="
-                pointer-events-none
-                w-24
-                rotate-[-6deg]
-                opacity-90
-                animate-[float_5s_ease-in-out_infinite]
-                sm:w-28
-                md:w-32
-                lg:w-40
-                drop-shadow-[0_10px_30px_rgba(0,0,0,0.3)]
-              "
+              className="mx-auto mt-8 w-28 rotate-[-6deg] animate-[float_5s_ease-in-out_infinite] drop-shadow-xl sm:w-36"
             />
+
+            <p className="mx-auto mt-8 max-w-lg text-sm leading-8 text-[#E4CDAF]/65 md:text-base">
+              A little corner of the internet where I collect
+              ideas, visual experiments, fan edits, and everything
+              in between. Made with curiosity, creativity,
+              and probably too much music.
+            </p>
+
+            <div className="mt-10 flex flex-wrap justify-center gap-4">
+
+              {/*<Link
+                href="/projects"
+                className="rounded-full border border-[#C2B280]/50 bg-[#C2B280]/10 px-8 py-4 text-[10px] uppercase tracking-[0.25em] transition hover:bg-[#C2B280] hover:text-[#3a251a]"
+              >
+                Explore My Works ↗
+              </Link>*/}
+
+              <Link
+                href="/contact"
+                className="rounded-full border border-[#E4CDAF]/20 px-8 py-4 text-[10px] uppercase tracking-[0.25em] text-[#E4CDAF]/70 transition hover:border-[#C2B280] hover:text-[#C2B280]"
+              >
+                Say Hello
+              </Link>
+
+            </div>
           </div>
+        </div>
 
-          {/* Decorative underline */}
-          <div className="mx-auto mt-8 flex items-center justify-center gap-3 sm:mt-10">
-            <span className="h-px w-12 bg-[#C2B280]/30 md:w-16" />
+        <div className="absolute bottom-8 left-0 right-0 flex justify-center">
+          <span className="text-[9px] uppercase tracking-[0.4em] text-[#E4CDAF]/30">
+            Scroll to explore ↓
+          </span>
+        </div>
 
-            <span className="h-1.5 w-1.5 rounded-full bg-[#C2B280]" />
+      </section>
 
-            <span className="h-px w-12 bg-[#C2B280]/30 md:w-16" />
-          </div>
+
+      {/* MARQUEE */}
+      <div className="overflow-hidden border-y border-[#C2B280]/15 py-5">
+        <div className="flex w-max animate-marquee gap-10 whitespace-nowrap">
+
+          {[0, 1, 2, 3].map((item) => (
+            <span
+              key={item}
+              className="font-serif text-2xl italic text-[#C2B280]/70"
+            >
+              DESIGN ✳ EDIT ✳ CREATE ✳ EXPERIMENT ✳ REPEAT ✳
+            </span>
+          ))}
+
         </div>
       </div>
 
-      {/* Short Description */}
-      <div className="mx-auto mt-10 max-w-xl text-center animate-fade-in">
-        <p className="text-sm leading-7 text-[#E4CDAF]/70 md:text-base">
-          Fan edits, random design experiments, and things I made for
-          friends — collected in one place. No strict theme, just things I
-          genuinely enjoyed creating.
-        </p>
-      </div>
 
-      {/* CTA BUTTONS */}
-      <div className="mt-12 flex flex-wrap items-center justify-center gap-4 animate-fade-in">
-        <Link
-          href="/projects"
-          className="group inline-flex items-center gap-3 rounded-full border border-[#C2B280]/40 bg-[#C2B280]/10 px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.25em] text-[#E4CDAF] backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#C2B280] hover:text-[#3a251a]"
-        >
-          View Projects
+      {/* SELECTED WORKS */}
+      <section className="mx-auto max-w-7xl px-6 py-28 md:px-12 lg:px-20">
 
-          <span className="transition-transform duration-300 group-hover:translate-x-1">
-            →
-          </span>
-        </Link>
+        <div className="mb-14 flex flex-col justify-between gap-5 md:flex-row md:items-end">
 
-        <Link
-          href="/contact"
-          className="group inline-flex items-center gap-3 rounded-full border border-[#E4CDAF]/15 px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.25em] text-[#E4CDAF]/70 backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C2B280]/50 hover:text-[#C2B280]"
-        >
-          Get in Touch
-        </Link>
-      </div>
+          <div>
+            <p className="mb-4 text-[10px] uppercase tracking-[0.35em] text-[#C2B280]">
+              01 — A glimpse of my creativity
+            </p>
 
-      {/* Highlights */}
-      <div className="mt-24 grid grid-cols-1 gap-4 sm:grid-cols-3 animate-fade-in">
-        {highlights.map((h) => (
-          <div
-            key={h.id}
-            className="group relative overflow-hidden rounded-2xl border border-[#E4CDAF]/10 bg-[#3a251a]/20 p-7 backdrop-blur-md transition-all duration-500 hover:border-[#C2B280]/40 hover:bg-[#3a251a]/40"
+            <h2 className="font-serif text-5xl italic md:text-7xl">
+              Selected <span className="text-[#C2B280]">works.</span>
+            </h2>
+          </div>
+
+        </div>
+
+
+        {/* PROJECT CARDS */}
+        <div className="grid gap-6 md:grid-cols-3">
+
+          {projects.map((project) => (
+            <Link
+              href="/projects"
+              key={project.number}
+              className="group"
+            >
+
+              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[#E4CDAF]/10 bg-[#3a251a]/40">
+
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                />
+
+                <span className="absolute left-5 top-5 text-[10px] tracking-widest text-white/70">
+                  {project.number}
+                </span>
+
+              </div>
+
+              <p className="mt-5 text-[9px] uppercase tracking-[0.3em] text-[#C2B280]/60">
+                {project.category}
+              </p>
+
+              <h3 className="mt-2 font-serif text-2xl italic transition group-hover:text-[#C2B280]">
+                {project.title}
+              </h3>
+
+              <p className="mt-2 text-xs leading-6 text-[#E4CDAF]/45">
+                {project.description}
+              </p>
+
+            </Link>
+          ))}
+
+        </div>
+
+
+        {/* EXPLORE ALL WORKS BUTTON */}
+        <div className="mt-14 flex justify-center">
+
+          <Link
+            href="/projects"
+            className="rounded-full border border-[#C2B280]/50 bg-[#C2B280]/10 px-9 py-4 text-[10px] uppercase tracking-[0.3em] transition duration-300 hover:bg-[#C2B280] hover:text-[#3a251a]"
           >
-            {/* Corner accent */}
-            <span className="absolute -right-8 -top-8 h-20 w-20 rounded-full bg-[#C2B280]/5 blur-2xl transition-all duration-500 group-hover:bg-[#C2B280]/10" />
+            Explore All Works ↗
+          </Link>
 
-            {/* Top row */}
-            <div className="relative flex items-start justify-between">
-              <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-[#C2B280]/50">
-                {h.id}
-              </span>
+        </div>
 
-              <span className="text-2xl text-[#C2B280]/70 transition-all duration-500 group-hover:scale-125 group-hover:text-[#C2B280]">
-                {h.emoji}
-              </span>
+      </section>
+
+
+      {/* ABOUT */}
+      <section className="relative border-y border-[#C2B280]/10 bg-[#3a251a]/20 px-6 py-28 md:px-12 lg:px-20">
+
+        <div className="mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
+
+          <div className="relative mx-auto w-full max-w-md">
+
+            <div className="aspect-[4/5] rotate-[-3deg] overflow-hidden rounded-2xl border border-[#C2B280]/20 bg-[#17110e]">
+
+              <img
+                src="/image/Gemini_Generated_Image_it36n7it36n7it36.png"
+                alt="About Melati"
+                className="h-full w-full object-cover"
+              />
+
             </div>
 
-            {/* Label */}
-            <p className="relative mt-10 font-serif text-3xl italic text-[#F3E8D6] transition-colors duration-300 group-hover:text-[#C2B280] md:text-4xl">
-              {h.label}
-            </p>
+            <span className="absolute -bottom-8 -right-4 rotate-[8deg] font-serif text-3xl italic text-[#C2B280]">
+              that's me!
+            </span>
 
-            {/* Description */}
-            <p className="relative mt-3 text-[10px] uppercase tracking-[0.25em] text-[#E4CDAF]/40">
-              {h.desc}
-            </p>
-
-            {/* Bottom line */}
-            <div className="relative mt-6 h-px w-full bg-[#C2B280]/10 transition-all duration-500 group-hover:bg-[#C2B280]/40" />
           </div>
-        ))}
-      </div>
 
-      {/* Bottom Hint */}
-      <div className="mt-16 flex items-center justify-center gap-3 text-[9px] uppercase tracking-[0.35em] text-[#E4CDAF]/30 animate-fade-in">
-      </div>
-    </section>
+
+          <div>
+
+            <p className="mb-5 text-[10px] uppercase tracking-[0.35em] text-[#C2B280]">
+              02 — Behind the screen
+            </p>
+
+            <h2 className="font-serif text-5xl italic leading-tight md:text-7xl">
+              A person with
+              <br />
+              <span className="text-[#C2B280]">
+                too many ideas.
+              </span>
+            </h2>
+
+            <div className="mt-8 space-y-5 text-sm leading-8 text-[#E4CDAF]/65">
+
+              <p>
+                Hi! I'm Melati, a creative enthusiast who enjoys
+                exploring the world of design, video editing,
+                and digital storytelling.
+              </p>
+
+              <p>
+                I started creating things simply because I
+                enjoyed it. From random fan edits to graphic
+                experiments, every project has become a little
+                part of my creative journey.
+              </p>
+
+              <p>
+                I'm always curious, always learning, and
+                always looking for another idea to bring to life.
+              </p>
+
+            </div>
+
+            <Link
+              href="/about"
+              className="mt-9 inline-block border-b border-[#C2B280]/50 pb-2 text-[10px] uppercase tracking-[0.25em] text-[#C2B280] transition hover:text-[#F3E8D6]"
+            >
+              More about me ↗
+            </Link>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
   );
 }
